@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/sidebar";
 import { NavLink } from "@/components/NavLink";
 
+//Holaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 const adminLinks = [
   { to: "/admin", label: "Dashboard", icon: LayoutDashboard },
   { to: "/admin/pets", label: "Mascotas", icon: PawPrint },
