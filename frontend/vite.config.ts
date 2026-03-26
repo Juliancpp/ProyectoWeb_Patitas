@@ -13,11 +13,11 @@ export default defineConfig(({ mode }) => ({
     },
     proxy: {
       "/api": {
-        target: "http://localhost:8000",
+        target: process.env.VITE_DEV_BACKEND || "http://52.34.119.16",
         changeOrigin: true,
       },
       "/media": {
-        target: "http://localhost:8000",
+        target: process.env.VITE_DEV_BACKEND || "http://52.34.119.16",
         changeOrigin: true,
       },
     },

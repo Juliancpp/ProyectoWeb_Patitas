@@ -16,11 +16,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # ──────────────────────────────── core ────────────────────────────────────
 SECRET_KEY = config('SECRET_KEY', default='django-insecure-change-me')
 DEBUG = config('DEBUG', default=True, cast=bool)
-ALLOWED_HOSTS = config('ALLOWED_HOSTS', default='localhost,127.0.0.1', cast=Csv())
-
-# ──────────────────────────── deployment ────────────────────────────────
-# Set DEBUG=False in production .env
-# Set ALLOWED_HOSTS=demotb.vitusproject.com,localhost,127.0.0.1 in .env
+ALLOWED_HOSTS = config(
+    'ALLOWED_HOSTS',
+    default='52.34.119.16,demotb.virtusproject.com',
+    cast=Csv(),
+)
 
 # ──────────────────────────── applications ────────────────────────────────
 INSTALLED_APPS = [
@@ -130,12 +130,12 @@ SIMPLE_JWT = {
 CORS_ALLOW_ALL_ORIGINS = config('CORS_ALLOW_ALL_ORIGINS', default=False, cast=bool)
 CORS_ALLOWED_ORIGINS = config(
     'CORS_ALLOWED_ORIGINS',
-    default='https://demotb.virtusproject.com',
+    default='http://52.34.119.16,https://demotb.virtusproject.com',
     cast=Csv(),
 )
 CSRF_TRUSTED_ORIGINS = config(
     'CSRF_TRUSTED_ORIGINS',
-    default='https://demotb.virtusproject.com',
+    default='http://52.34.119.16,https://demotb.virtusproject.com',
     cast=Csv(),
 )
 
